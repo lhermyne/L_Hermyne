@@ -54,7 +54,8 @@
       "facebook": {
         "username": "marinetondelierfr"
       }
-    }
+    },
+    "enabled": false
   },
   {
     "id": "françois ruffin",
@@ -73,7 +74,8 @@
       "facebook": {
         "username": "FrancoisRuffin80"
       }
-    }
+    },
+    "enabled": false
   },
   {
     "id": "fabien roussel",
