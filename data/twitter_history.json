@@ -20985,85 +20985,117 @@
     "platform": "twitter",
     "date": "2026-12-19",
     "accounts": {
-      "francois asselineau": {
-        "display_name": "François ASSELINEAU",
-        "username": "f_asselineau",
-        "followers": 387381
-      },
-      "jordan bardella": {
-        "display_name": "Jordan BARDELLA",
-        "username": "J_Bardella",
-        "followers": 645565
-      },
-      "raphael glucksmann": {
-        "display_name": "Raphaël GLUCKSMANN",
-        "username": "rglucks1",
-        "followers": 315987
-      },
-      "nicolas dupont aignan": {
-        "display_name": "Nicolas DUPONT-AIGNAN",
-        "username": "dupontaignan",
-        "followers": 469761
-      },
-      "eric zemmour": {
-        "display_name": "Eric ZEMMOUR",
-        "username": "ZemmourEric",
-        "followers": 577440
-      },
-      "dominique de villepin": {
-        "display_name": "Dominique DE VILLEPIN",
-        "username": "Villepin",
-        "followers": 181157
-      },
-      "edouard philippe": {
-        "display_name": "Édouard PHILIPPE",
-        "username": "EPhilippe_LH",
-        "followers": 942187
-      },
-      "nathalie arthaud": {
-        "display_name": "Nathalie ARTHAUD",
-        "username": "n_arthaud",
-        "followers": 52325
-      },
-      "florian philippot": {
-        "display_name": "Florian PHILIPPOT",
-        "username": "f_philippot",
-        "followers": 523917
-      },
-      "marine le pen": {
-        "display_name": "Marine LE PEN",
-        "username": "MLP_officiel",
-        "followers": 3054266
+      "david lisnard": {
+        "display_name": "David LISNARD",
+        "username": "davidlisnard",
+        "followers": 249775,
+        "scraped": true,
+        "source": "GraphQL"
       },
       "jean luc melenchon": {
         "display_name": "Jean-Luc MÉLENCHON",
         "username": "JLMelenchon",
-        "followers": 2762195
+        "followers": 2762604,
+        "scraped": true,
+        "source": "GraphQL"
       },
-      "gabriel attal": {
-        "display_name": "Gabriel ATTAL",
-        "username": "GabrielAttal",
-        "followers": 290502
-      },
-      "sarah knafo": {
-        "display_name": "Sarah KNAFO",
-        "username": "knafo_sarah",
-        "followers": 264669
+      "nicolas dupont aignan": {
+        "display_name": "Nicolas DUPONT-AIGNAN",
+        "username": "dupontaignan",
+        "followers": 469781,
+        "scraped": true,
+        "source": "GraphQL"
       },
       "bruno retailleau": {
         "display_name": "Bruno RETAILLEAU",
         "username": "BrunoRetailleau",
-        "followers": 216647
+        "followers": 216656,
+        "scraped": true,
+        "source": "GraphQL"
       },
-      "david lisnard": {
-        "display_name": "David LISNARD",
-        "username": "davidlisnard",
-        "followers": 249148
+      "raphael glucksmann": {
+        "display_name": "Raphaël GLUCKSMANN",
+        "username": "rglucks1",
+        "followers": 316000,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "francois asselineau": {
+        "display_name": "François ASSELINEAU",
+        "username": "f_asselineau",
+        "followers": 387430,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "sarah knafo": {
+        "display_name": "Sarah KNAFO",
+        "username": "knafo_sarah",
+        "followers": 264971,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "florian philippot": {
+        "display_name": "Florian PHILIPPOT",
+        "username": "f_philippot",
+        "followers": 523945,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "gabriel attal": {
+        "display_name": "Gabriel ATTAL",
+        "username": "GabrielAttal",
+        "followers": 290937,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "jordan bardella": {
+        "display_name": "Jordan BARDELLA",
+        "username": "J_Bardella",
+        "followers": 645607,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "marine le pen": {
+        "display_name": "Marine LE PEN",
+        "username": "MLP_officiel",
+        "followers": 3054456,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "edouard philippe": {
+        "display_name": "Édouard PHILIPPE",
+        "username": "EPhilippe_LH",
+        "followers": 942178,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "dominique de villepin": {
+        "display_name": "Dominique DE VILLEPIN",
+        "username": "Villepin",
+        "followers": 181163,
+        "scraped": true,
+        "source": "GraphQL"
       },
       "fabien roussel": {
         "display_name": "Fabien ROUSSEL",
         "username": "Fabien_Roussel",
-        "followers": 105925
+        "followers": 105928,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "eric zemmour": {
+        "display_name": "Eric ZEMMOUR",
+        "username": "ZemmourEric",
+        "followers": 577467,
+        "scraped": true,
+        "source": "GraphQL"
+      },
+      "nathalie arthaud": {
+        "display_name": "Nathalie ARTHAUD",
+        "username": "n_arthaud",
+        "followers": 52331,
+        "scraped": true,
+        "source": "GraphQL"
       }
     }
   }
