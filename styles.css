@@ -2,14 +2,14 @@
 
 :root {
   --encre: #0f1013;
-  --blanc: #f1efe9;
+  --blanc: #fff6e3;
   --texte-doux: #d9d7d1;
   --secondaire: #b8b7b1;
   --filet: rgba(241, 239, 233, 0.16);
   --filet-fort: rgba(241, 239, 233, 0.5);
   --voile: rgba(15, 16, 19, 0.74);
-  --bleu: #3a559f;
-  --rouge: #cf1a2b;
+  --bleu: #5378be;
+  --rouge: #cb535b;
   --rouge-clair: #f07a85;
   --marge: clamp(20px, 5vw, 72px);
   --titres: "Newsreader", Georgia, "Times New Roman", serif;
@@ -85,11 +85,11 @@ button {
   position: absolute;
   top: 0;
   left: 0;
-  width: 142%;
+  width: 100%;
   max-width: none;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 40%;
+  object-position: 55% 45%;
   transform-origin: 70% 45%;
   animation: fond-entree 2.6s var(--sortie) both;
 }
@@ -98,8 +98,8 @@ button {
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--grain), rgba(15, 16, 19, 0.36);
-  background-size: 220px 220px, auto;
+  background: linear-gradient(180deg, #08091d33, #08091d14 40%, #08091d99);
+  background-size: cover;
 }
 
 @keyframes fond-entree {
@@ -808,30 +808,14 @@ tr.est-focus .portrait img {
   line-height: 1.25;
 }
 
-/* Actus */
-
-.flux {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-}
-
-.flux figcaption {
-  margin-bottom: 18px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--filet);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--secondaire);
-}
-
-.flux iframe {
+/* Le Phare */
+.apercu-phare {
   display: block;
   width: 100%;
-  height: 360px;
-  border: 0;
+  height: clamp(440px, 70svh, 810px);
+  margin-top: 28px;
+  border: 1px solid var(--filet-fort);
+  background: var(--encre);
 }
 
 /* Liens */
@@ -985,7 +969,7 @@ tr.est-focus .portrait img {
 @media (max-width: 760px) {
   .fond img {
     width: 100%;
-    object-position: 53% 30%;
+    object-position: 73% 40%;
   }
 
   .marque span {
@@ -1091,8 +1075,8 @@ tr.est-focus .portrait img {
     margin-top: 10px;
   }
 
-  .flux {
-    grid-template-columns: 1fr;
+  .fond::after {
+    background: linear-gradient(180deg, #08091d44, #08091d55 35%, #08091de6 78%);
   }
 
   .liens a {
