@@ -82,6 +82,8 @@ button {
 }
 
 .fond img {
+  filter: blur(3px);
+  scale: 1.025;
   position: absolute;
   top: 0;
   left: 0;
